@@ -1,0 +1,5 @@
+Use tabulate or prettytable module to print the results in table forms
+There are more than one table formats in tabulate, so explore them, if required
+
+
+Do exception handling as well

@@ -1,0 +1,6 @@
+Maybe you can highlight the column with which the user want the result,
+example: Like if he wants best colleges with highest_packages, so when we print the result we highlight the highest_package column
+There might be a function in the tabulate module
+
+
+You can use rich module to print tables as well, because there some good tables 
